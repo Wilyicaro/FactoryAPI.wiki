@@ -102,4 +102,13 @@ This name is mainly used to store variables, either directly, or as a prefix sep
 
 You can use either of these two formats, depending on what you are going to do, one may be more suitable than the other.  
 The main advantage of using the Json Array is that the order of the elements is guaranteed regardless of the context, which is often important, especially if there are many elements with renderings that need order.  
-As you can see in the examples, `${<variable_name>}` is the format used for variables inside expressions
+
+### Common Field Types
+- Numeric Expression -> a string representing a numeric expression that accepts operations, parentheses, functions, and variables in the form `${<variable_name>}`
+  Operators -> `+` | `\` (division) | `-` | `*` (multiplication) | `%` | `^` | `>>` | `<<`
+  - `+` -> addition operation
+  - `+` -> subtraction operation
+  - `*` -> multiplication operation
+  - `/` -> division operation
+  - `%` -> modulus operation
+  Functions
