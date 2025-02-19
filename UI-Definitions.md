@@ -32,3 +32,74 @@ Once it has not been applied, it can only be applied again when the screen is re
 ```
 ### Description
 - `applyCondition` -> accepts boolean values or boolean expressions
+
+## Elements
+This is what makes up the UI Definition, elements are used for everything from storing variables to placing widgets on screens.
+They are divided by types, each having its function and fields.  
+Fields are generally optional, to avoid errors occurring during execution, and those that occur in expressions fails are warned in the console, but do not cause crashes.  
+Every element needs to have a name, either as a key if the elements are in a Json Object, or in a field on the element if they are in a Json Array.  
+This name is mainly used to store variables, either directly, or as a prefix separated by `.`, in element types like `children`, which have the option of applying a prefix to its subelements.
+
+### Json Object Example
+```
+"elements": {
+ "tutorialButton": {
+  "type": "add_button",
+  "x": "(${width}-150)/2",
+  "y": 122,
+  "width": 150,
+  "height": 30,
+  "message": {"translate": "gui.advancements"},
+  "spriteOverride": "minecraft:toast/system",
+  "highlightedSpriteOverride": "minecraft:toast/tutorial",
+  "actions": {
+   "open_default_screen": "skin_customization"
+  }
+  "cool_variable": 10,
+  "factoryAPIIsCool": {
+   "type": "draw_string",
+   "x": "(${width}-${factoryAPIIsCool.component.width})/2",
+   "y": {"reference": "cool_variable"},
+   "component": "Factory API Is Cool!"
+  }
+ }
+}
+```
+### Json Array Example
+```
+"elements": [
+  {
+  "name": "tutorialButton",
+  "type": "add_button",
+  "x": "(${width}-150)/2",
+  "y": 122,
+  "width": 150,
+  "height": 30,
+  "message": {"translate": "gui.advancements"},
+  "spriteOverride": "minecraft:toast/system",
+  "highlightedSpriteOverride": "minecraft:toast/tutorial",
+  "actions": {
+   "open_default_screen": "skin_customization"
+  }
+ },
+ {
+  "name": "cool_variable",
+  "type": "put_number",
+  "value": 10
+ },
+ {
+  "name": "factoryAPIIsCool",
+  "type": "draw_string",
+  "x": "(${width}-${factoryAPIIsCool.component.width})/2",
+  "y": {"reference": "cool_variable"},
+  "component": "Factory API Is Cool!"
+ }
+]
+```
+### Generic Element Description
+- `type` -> identifier of the desired element type
+- `name` -> name of the element, used if the elements are using a Json Array format
+
+You can use either of these two formats, depending on what you are going to do, one may be more suitable than the other.
+The main advantage of using the Json Array is that the order of the elements is guaranteed regardless of the context, which is often important, especially if there are many elements with renderings that need order.
+As you can see in the examples, `${<variable_name>}` is the format used for variables inside expressions
