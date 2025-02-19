@@ -37,6 +37,7 @@ Once it has not been applied, it can only be applied again when the screen is re
 This is what makes up the UI Definition, elements are used for everything from storing variables to placing widgets on screens.
 They are divided by types, each having its function and fields.  
 Fields are generally optional, to avoid errors occurring during execution, and those that occur in expressions fails are warned in the console, but do not cause crashes.  
+
 Every element needs to have a name, either as a key if the elements are in a Json Object, or in a field on the element if they are in a Json Array.  
 This name is mainly used to store variables, either directly, or as a prefix separated by `.`, in element types like `children`, which have the option of applying its name as a prefix to its subelements.
 
@@ -104,11 +105,46 @@ You can use either of these two formats, depending on what you are going to do, 
 The main advantage of using the Json Array is that the order of the elements is guaranteed regardless of the context, which is often important, especially if there are many elements with renderings that need order.  
 
 ### Common Field Types
-- Numeric Expression -> a string representing a numeric expression that accepts operations, parentheses, functions, and variables in the form `${<variable_name>}`
-  Operators -> `+` | `\` (division) | `-` | `*` (multiplication) | `%` | `^` | `>>` | `<<`
-  - `+` -> addition operation
-  - `+` -> subtraction operation
-  - `*` -> multiplication operation
-  - `/` -> division operation
-  - `%` -> modulus operation
-  Functions
+- **Numeric Expression** -> a string representing a numeric expression that accepts operations, parentheses, functions, and variables
+
+  **Operators**
+  - `+` -> addition
+  - `+` -> subtraction
+  - `*` -> multiplication
+  - `/` -> division
+  - `%` -> modulus
+  - `&` -> and
+  - `|` -> or
+  - `^` -> exclusive-or
+  - `>>` -> arithmetic shift right operation
+  - `<<` -> arithmetic shift left operation
+  
+  **Functions**
+  - `sqrt` -> square root (`sqrt x`)
+  - `cbrt` -> cube root (`cbrt x`)
+  - `pow` -> power (`pow x y`)
+  - `min` -> the smaller number of the two (`min x y`)
+  - `max` -> the bigger number of the two  (`max x y`)
+  - `clamp` -> the first number limited to the range of the two sequential ones (`clamp x y z`)
+
+- **Boolean Expression** -> a string representing a boolean expression that accepts equalities, logical operations and variables
+
+  **Equalities**
+  - `==` -> equal
+  - `!=` -> different
+  - `>` -> bigger
+  - `<` -> smaller
+  - `>=` -> bigger or equal 
+  - `<=` -> smaller or equal
+
+  **Logical Operators**
+  - `&&` -> and
+  - `||` -> or
+  - `!` -> not
+  - `&` -> bitwise and
+  - `|` -> bitwise or
+
+Both types of expressions have the same variable format, which is `${<variable_name>}`, where `<variable_name>` is the name of the desired variable.
+
+Also in both types it is possible to use a fallback value, which has the following format: `${leftPos}:0`
+This prevents the expression from failing, and obviously provides the fallback value instead.
