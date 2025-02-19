@@ -38,7 +38,7 @@ This is what makes up the UI Definition, elements are used for everything from s
 They are divided by types, each having its function and fields.  
 Fields are generally optional, to avoid errors occurring during execution, and those that occur in expressions fails are warned in the console, but do not cause crashes.  
 Every element needs to have a name, either as a key if the elements are in a Json Object, or in a field on the element if they are in a Json Array.  
-This name is mainly used to store variables, either directly, or as a prefix separated by `.`, in element types like `children`, which have the option of applying a prefix to its subelements.
+This name is mainly used to store variables, either directly, or as a prefix separated by `.`, in element types like `children`, which have the option of applying its name as a prefix to its subelements.
 
 ### Json Object Example
 ```
