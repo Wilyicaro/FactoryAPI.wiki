@@ -100,6 +100,6 @@ This name is mainly used to store variables, either directly, or as a prefix sep
 - `type` -> identifier of the desired element type
 - `name` -> name of the element, used if the elements are using a Json Array format
 
-You can use either of these two formats, depending on what you are going to do, one may be more suitable than the other.
-The main advantage of using the Json Array is that the order of the elements is guaranteed regardless of the context, which is often important, especially if there are many elements with renderings that need order.
+You can use either of these two formats, depending on what you are going to do, one may be more suitable than the other.  
+The main advantage of using the Json Array is that the order of the elements is guaranteed regardless of the context, which is often important, especially if there are many elements with renderings that need order.  
 As you can see in the examples, `${<variable_name>}` is the format used for variables inside expressions
