@@ -19,7 +19,8 @@ Clearly the main focus of the Factory API is for developers, but that doesn't st
 * `CommonNetwork` | **a unified way of registering and sending packets, with minimal changes between game versions**
 * `CommonRecipeManager` | **a unified way of accessing the recipes loaded, both on the server-side and on the client-side (synchronizing the recipes +1.21.2)**
 * `IFactoryStorage` | **an interface to expose the storages of a `BlockEntity` to mod loaders' accessors**
-* `FactoryStorage` | **a class for identifiers of the default implemented storages, used in `IFactoryStorage.getStorage**
+* `FactoryStorage` | **a class for identifiers of the default implemented storages, used in `IFactoryStorage.getStorage`**
+* `IFactoryItem` | **an interface to expose the storages of an `Item` to mod loaders' accessors, and some other client features such block entity renderer and custom armor models**
 * `RegistryListing` | **a class to facilitate registration between mod loaders, also allowing the organization of holders between different listings**
 * `FactoryAPIPlatform` | **a class for numerous methods unified across mod loaders and game versions, from getting information about loaded mods to creating instances of `RegistryListing`**
 * `ItemContainerPlatform` | **a class focused on facilitating interaction with fluid and energy containers between mod loaders**
