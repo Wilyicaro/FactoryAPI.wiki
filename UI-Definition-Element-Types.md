@@ -79,7 +79,7 @@ The following Element Types are related to rendering, and share the following fi
    - `width` -> width of this render, it's 0 by default (integer or integer expression)
    - `height` -> height of this render, it's 0 by default (integer or integer expression)
    - `imageWidth` -> width of the texture of this render, it's 256 by default (integer or integer expression)
-   - ´imageHeight` -> height of the texture of this render, it's 256 by default (integer or integer expression)
+   - `imageHeight` -> height of the texture of this render, it's 256 by default (integer or integer expression)
 
 - `blit_sprite` -> **Renders a gui sprite on the interface**
    - `texture` -> a resource location defining the sprite to be rendered
