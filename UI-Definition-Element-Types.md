@@ -13,6 +13,7 @@ The following Element Types are related to widgets, and share the following fiel
   - `width` -> width of this widget (integer or integer expression)
   - `height` -> height this widget (integer or integer expression)
   - `order` -> order in which this widget will be added, its default is `${renderablesCount}`(integer or integer expression)
+  - `isVisible` -> controls the visibility of this widget, without removing it (boolean or boolean expression)
 
 ***
 
