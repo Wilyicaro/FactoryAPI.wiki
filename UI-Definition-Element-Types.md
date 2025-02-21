@@ -2,8 +2,8 @@
 The following UI Definition Element Types are added by default to the Factory API, but other mods that integrate with it may add others
 
 - `children` -> **Organizes the elements within the JSON file and allows you to add a prefix to their name**
-   - applyPrefix -> true by default, accepts only boolean values ​​and controls whether the prefix, which is the name of this element, will be applied to its subelements
-   - elements -> UI Definition elements
+   - `applyPrefix` -> true by default, accepts only boolean values ​​and controls whether the prefix, which is the name of this element, will be applied to its subelements
+   - `elements` -> UI Definition elements
 
 ## Widget Element Types
 The following Element Types are related to widgets, and share the following fields:
