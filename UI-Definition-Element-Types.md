@@ -25,7 +25,7 @@ The following Element Types are related to widgets, and share the following fiel
 
 - `add_slider` -> **Adds a slider to the interface**
    - `selected` -> accepts boolean values or boolean expressions, defining the initial state of this checkbox
-   - `actions` -> an array of actions, that will be executed when pressing this checkbox
+   - `entries` -> an array of cycle actions entries, that will be executed when changing the selected cycle entry
 
 - `modify_widget` -> **Modify widgets on the interface**
    - `range` -> an integer range defining the indexes of the widgets to be modified
