@@ -8,7 +8,7 @@ To make it easier to understand, they will be divided into 3 topics, the `Target
 It's a way for UI Definition to be applied to interfaces.
 
 ### Example
-```
+```json
 "targetUI": "title_screen",
 "targetType": "id" (default)
 "targetRange": "instance" (default)
@@ -27,7 +27,7 @@ It's a field in the UI Definition or in one of its elements that supports boolea
 Once it has not been applied, it can only be applied again when the screen is reloaded (when it is resized, for example).
 
 ### Example
-```
+```json
 "applyCondition": "${windowHeight}>=720"
 ```
 ### Description
@@ -42,7 +42,7 @@ Every element needs to have a name, either as a key if the elements are in a Jso
 This name is mainly used to store variables, either directly, or as a prefix separated by `.`, in element types like `children`, which have the option of applying its name as a prefix to its subelements.
 
 ### Json Object Example
-```
+```json
 "elements": {
  "tutorialButton": {
   "type": "add_button",
@@ -67,7 +67,7 @@ This name is mainly used to store variables, either directly, or as a prefix sep
 }
 ```
 ### Json Array Example
-```
+```json
 "elements": [
   {
   "name": "tutorialButton",
