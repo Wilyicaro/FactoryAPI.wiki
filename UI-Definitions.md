@@ -43,59 +43,71 @@ This name is mainly used to store variables, either directly, or as a prefix sep
 
 ### Json Object Example
 ```json
-"elements": {
- "tutorialButton": {
-  "type": "add_button",
-  "x": "(${width}-150)/2",
-  "y": 122,
-  "width": 150,
-  "height": 30,
-  "message": {"translate": "gui.advancements"},
-  "spriteOverride": "minecraft:toast/system",
-  "highlightedSpriteOverride": "minecraft:toast/tutorial",
-  "actions": {
-   "open_default_screen": "skin_customization"
-  },
-  "cool_variable": 10,
-  "factoryAPIIsCool": {
-   "type": "draw_string",
-   "x": "(${width}-${factoryAPIIsCool.component.width})/2",
-   "y": {"reference": "cool_variable"},
-   "component": "Factory API Is Cool!"
+{
+  "elements": {
+    "tutorialButton": {
+      "type": "add_button",
+      "x": "(${width}-150)/2",
+      "y": 122,
+      "width": 150,
+      "height": 30,
+      "message": {
+        "translate": "gui.advancements"
+      },
+      "spriteOverride": "minecraft:toast/system",
+      "highlightedSpriteOverride": "minecraft:toast/tutorial",
+      "actions": {
+        "open_default_screen": "skin_customization"
+      },
+      "cool_variable": 10,
+      "factoryAPIIsCool": {
+        "type": "draw_string",
+        "x": "(${width}-${factoryAPIIsCool.component.width})/2",
+        "y": {
+          "reference": "cool_variable"
+        },
+        "component": "Factory API Is Cool!"
+      }
+    }
   }
- }
 }
 ```
 ### Json Array Example
 ```json
-"elements": [
-  {
-  "name": "tutorialButton",
-  "type": "add_button",
-  "x": "(${width}-150)/2",
-  "y": 122,
-  "width": 150,
-  "height": 30,
-  "message": {"translate": "gui.advancements"},
-  "spriteOverride": "minecraft:toast/system",
-  "highlightedSpriteOverride": "minecraft:toast/tutorial",
-  "actions": {
-   "open_default_screen": "skin_customization"
-  }
- },
- {
-  "name": "cool_variable",
-  "type": "put_number",
-  "value": 10
- },
- {
-  "name": "factoryAPIIsCool",
-  "type": "draw_string",
-  "x": "(${width}-${factoryAPIIsCool.component.width})/2",
-  "y": {"reference": "cool_variable"},
-  "component": "Factory API Is Cool!"
- }
-]
+{
+  "elements": [
+    {
+      "name": "tutorialButton",
+      "type": "add_button",
+      "x": "(${width}-150)/2",
+      "y": 122,
+      "width": 150,
+      "height": 30,
+      "message": {
+        "translate": "gui.advancements"
+      },
+      "spriteOverride": "minecraft:toast/system",
+      "highlightedSpriteOverride": "minecraft:toast/tutorial",
+      "actions": {
+        "open_default_screen": "skin_customization"
+      }
+    },
+    {
+      "name": "cool_variable",
+      "type": "put_number",
+      "value": 10
+    },
+    {
+      "name": "factoryAPIIsCool",
+      "type": "draw_string",
+      "x": "(${width}-${factoryAPIIsCool.component.width})/2",
+      "y": {
+        "reference": "cool_variable"
+      },
+      "component": "Factory API Is Cool!"
+    }
+  ]
+}
 ```
 ### Generic Element Description
 - `type` -> identifier of the desired element type
