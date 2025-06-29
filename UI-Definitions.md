@@ -55,7 +55,7 @@ This name is mainly used to store variables, either directly, or as a prefix sep
   "highlightedSpriteOverride": "minecraft:toast/tutorial",
   "actions": {
    "open_default_screen": "skin_customization"
-  }
+  },
   "cool_variable": 10,
   "factoryAPIIsCool": {
    "type": "draw_string",
